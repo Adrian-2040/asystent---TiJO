@@ -1,0 +1,115 @@
+/* =============================================================
+   style.css - WYGLĄD STRONY
+   ============================================================= */
+
+/* Styl dla całej strony - tło i czcionka */
+body {
+    font-family: Arial, sans-serif; /* czcionka dla całej strony */
+    background-color: #f0f4f8;      /* jasne szare tło */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Główne pudełko ze wszystkimi elementami - wyśrodkowane */
+.container {
+    max-width: 800px;       /* maksymalna szerokość */
+    margin: 0 auto;         /* wyśrodkowanie na stronie */
+    background: white;      /* białe tło pudełka */
+    padding: 30px;
+    border-radius: 8px;     /* zaokrąglone rogi */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* lekki cień */
+}
+
+/* Nagłówek H1 */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+/* Opis pod nagłówkiem */
+.opis {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Ostrzeżenie o braku klucza API */
+.ostrzezenie {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    color: #856404;
+}
+
+/* Etykieta "Twój kod:" */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #2c3e50;
+}
+
+/* Pole tekstowe do wklejania kodu */
+textarea {
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    font-family: monospace;  /* czcionka do kodu - równa szerokość liter */
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;        /* można rozciągać w pionie */
+    box-sizing: border-box;  /* szerokość wlicza padding */
+}
+
+/* Przycisk "Generuj testy" */
+button {
+    display: block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    background-color: #3498db;  /* niebieski kolor */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;            /* kursor zmienia się w rączkę przy hover */
+}
+
+/* Przycisk po najechaniu myszką */
+button:hover {
+    background-color: #2980b9;  /* ciemniejszy niebieski */
+}
+
+/* Przycisk gdy jest zablokowany (podczas ładowania) */
+button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+/* Sekcja z wynikami AI */
+#wyniki {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    white-space: pre-wrap;   /* zachowuje nowe linie i spacje */
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Klasa ukrywająca element - używana przez JavaScript */
+.ukryty {
+    display: none;
+}
+
+/* Komunikat błędu */
+.blad {
+    color: #e74c3c;
+    background: #fdecea;
+    border: 1px solid #e74c3c;
+    padding: 10px;
+    border-radius: 5px;
+}

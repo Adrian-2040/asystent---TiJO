@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!--
+    index.html - STRONA KTÓRĄ WIDZI UŻYTKOWNIK
+    Flask wyświetla ten plik gdy wchodzimy na http://localhost:5000
+    Plik jest w folderze templates/ bo Flask tam szuka plików HTML.
+-->
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Generator Testów Jednostkowych</title>
+    <!-- Łączymy nasz plik CSS ze stylami wyglądu strony -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <!-- NAGŁÓWEK STRONY -->
+    <div class="container">
+        <h1>🧪 Generator Testów Jednostkowych</h1>
+        <p class="opis">Wklej swój kod, kliknij przycisk — AI wygeneruje testy jednostkowe.</p>
+
+        <!-- OSTRZEŻENIE gdy brak klucza API -->
+        <!-- {{ jest_klucz }} to zmienna z Pythona (Flask) - sprawdzamy czy klucz jest ustawiony -->
+        {% if not jest_klucz %}
+        <div class="ostrzezenie">
+            ⚠️ Brak klucza API! Ustaw zmienną GEMINI_API_KEY i uruchom ponownie aplikację.
+        </div>
+        {% endif %}
+
+        <!-- POLE DO WKLEJANIA KODU -->
+        <label for="kod">Twój kod:</label>
+        <textarea id="kod" placeholder="Wklej tutaj swój kod..."></textarea>
+
+        <!-- PRZYCISK - po kliknięciu JavaScript wysyła kod do Pythona -->
+        <button id="przycisk" onclick="generujTesty()">Generuj testy ▶</button>
+
+        <!-- WYNIKI - tutaj pojawi się odpowiedź AI -->
+        <div id="wyniki" class="ukryty"></div>
+
+    </div>
+
+    <!-- Łączymy nasz plik JavaScript który obsługuje kliknięcia -->
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
